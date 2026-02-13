@@ -1,0 +1,65 @@
+.galerea {
+    display: grid;
+    justify-content: center;
+ grid-template-columns: 150px 150px 150px;
+ grid-template-rows: 150px 150px 150px;
+ gap: 7px;
+}
+
+.kartinki {
+  display: flex;
+    background-color: rgb(0, 0, 0);
+    padding: 10px;
+    border-radius: 5px;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 20px;
+}
+
+.kartinki:hover {
+    transform: scale(1.5);
+    background-color: rgb(207, 125, 125);
+}
+
+
+
+@media (min-width: 576px) {
+    .h1 {
+    font-size: 28px;
+}}
+
+
+@media (min-width: 768px) {
+    .h2 {
+    font-size: 28px;
+}}
+
+
+@media (min-width: 1200px) {
+    .h3 {
+    font-size: 28px;
+}}
+
+
+nav ul {
+display: flex;
+gap: 20px;
+}
+@media (max-width: 600px) {
+nav ul {
+flex-direction: column;
+
+gap: 10px;
+}
+}
+
+.galerea {
+display: flex;
+flex-direction: row;
+}
+@media (max-width: 600px) {
+.galerea {
+flex-direction: column;
+}
+}
